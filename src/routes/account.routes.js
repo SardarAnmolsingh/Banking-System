@@ -19,7 +19,7 @@ router.post("/", authMiddleware.authMiddleware, accountController.createAccountC
  * - GET /api/accounts/
  * - Get all accounts of the logged-in user
  * - Protected Route
- */
+ */ 
 router.get("/", authMiddleware.authMiddleware, accountController.getUserAccountsController)
 
 

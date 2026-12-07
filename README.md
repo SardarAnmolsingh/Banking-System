@@ -236,7 +236,7 @@ Feel free to fork the repository and submit a pull request.
 **Anmol Singh**
 
 - GitHub:   https://github.com/SardarAnmolsingh
-- LinkedIn: https://linkedin.com/in/yourprofile
+- LinkedIn: www.linkedin.com/in/anmol-singh-900942238
 
 ---
 

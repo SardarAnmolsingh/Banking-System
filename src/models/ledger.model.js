@@ -19,7 +19,7 @@ const ledgerSchema = new mongoose.Schema({
         ref: "transaction",
         required: [ true, "Ledger must be associated with a transaction" ],
         index: true,
-        immutable: true
+        immutable: true 
     },
     type: {
         type: String,

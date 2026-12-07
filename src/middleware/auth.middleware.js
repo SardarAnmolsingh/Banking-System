@@ -11,7 +11,7 @@ async function authMiddleware(req, res, next) {
     if (!token) {
         return res.status(401).json({
             message: "Unauthorized access, token is missing"
-        })
+        }) 
     }
 
     const isBlacklisted = await tokenBlackListModel.findOne({ token })
