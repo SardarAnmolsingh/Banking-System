@@ -203,19 +203,7 @@ COOKIE_SECRET=
 
 ---
 
-# 📷 Screenshots
 
-> Add screenshots here.
-
-```
-assets/
-├── login.png
-├── dashboard.png
-├── transactions.png
-└── api.png
-```
-
----
 
 # 💡 Learning Outcomes
 
@@ -242,17 +230,12 @@ Feel free to fork the repository and submit a pull request.
 
 ---
 
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
----
 
 # 👨‍💻 Author
 
 **Anmol Singh**
 
-- GitHub: https://github.com/yourusername
+- GitHub:   https://github.com/SardarAnmolsingh
 - LinkedIn: https://linkedin.com/in/yourprofile
 
 ---
